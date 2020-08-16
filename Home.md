@@ -1,0 +1,1 @@
+https://github.com/sjPlot/Zettelkasten/releases/download/v3.3.1.9/Zettelkasten-3.3.1.9.exe
